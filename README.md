@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Ye Swan Kyaw
 
-<!--
-**YeSwanKyaw/YeSwanKyaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enterprise Cloud Computing & Management student at Republic Polytechnic, Singapore.
 
-Here are some ideas to get you started:
+Interested in **Cloud Infrastructure, Networking, IT Operations and Automation**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+
+- GPA: 3.83 / 4.00
+- Director's Honour Roll — 3 consecutive semesters
+- 3rd Place — Supervity Autopilot Asia Hackathon 2026, Finance Track
+
+## Featured Projects
+
+### Agentic Accounts Payable Command Center
+Award-winning multi-agent AI solution for automating invoice processing, vendor workflows and financial approvals.
+
+### SMRT Operations Centre Simulation
+Interactive dual-screen IT operations simulation featuring command-line troubleshooting, simulated data centre failover, server auto-scaling and live dashboard synchronisation.
+
+*Currently in development for RP Open House.*
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming & Web | Python, JavaScript, Java, HTML/CSS, SQL |
+| Cloud | AWS, Microsoft Azure |
+| Networking | TCP/IP, DNS, VLAN, Subnetting |
+| Infrastructure | Linux, Windows Server, VMware |
+| Tools | Git, GitHub, Docker |
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/ye-swan-kyaw-603921390/)

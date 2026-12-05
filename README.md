@@ -12,13 +12,25 @@ Interested in **Cloud Infrastructure, Networking, IT Operations and Automation**
 
 ## Featured Projects
 
-### Agentic Accounts Payable Command Center
-Award-winning multi-agent AI solution for automating invoice processing, vendor workflows and financial approvals.
-
 ### [SMRT Operations Centre Simulation](https://github.com/YeSwanKyaw/smrt-ops-booth)
-Interactive dual-screen IT operations simulation featuring command-line troubleshooting, simulated data centre failover, server auto-scaling and live dashboard synchronisation.
-*Currently in development for RP Open House.*
+Interactive dual-screen IT operations simulation developed
+for RP Open House, featuring incident management, network
+troubleshooting, data centre failover, server auto-scaling
+and live infrastructure monitoring.
+**Tech:** Python, JavaScript, HTML, CSS
 
+### [Answer and Conquer](https://github.com/YeSwanKyaw/C270-Project)
+Full-stack multiplayer trivia strategy game developed as
+a C270 team project, featuring real-time multiplayer,
+AI opponents, cloud database integration and CI/CD pipelines.
+**Tech:** Python, Node.js, Express, Flask, MySQL,
+Socket.IO, Docker, GitHub Actions
+
+### Agentic Accounts Payable Command Center
+Award-winning multi-agent AI solution for automating
+invoice processing, vendor workflows and financial approvals.
+**Achievement:** 3rd Place — Autopilot Asia Hackathon 2026,
+Finance Track.
 ## Technical Skills
 
 | Category | Technologies |

@@ -15,9 +15,8 @@ Interested in **Cloud Infrastructure, Networking, IT Operations and Automation**
 ### Agentic Accounts Payable Command Center
 Award-winning multi-agent AI solution for automating invoice processing, vendor workflows and financial approvals.
 
-### SMRT Operations Centre Simulation
+### [SMRT Operations Centre Simulation](https://github.com/YeSwanKyaw/smrt-ops-booth)
 Interactive dual-screen IT operations simulation featuring command-line troubleshooting, simulated data centre failover, server auto-scaling and live dashboard synchronisation.
-
 *Currently in development for RP Open House.*
 
 ## Technical Skills
